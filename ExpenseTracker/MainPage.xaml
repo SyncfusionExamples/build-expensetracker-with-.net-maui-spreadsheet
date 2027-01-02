@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:spreadsheet="clr-namespace:Syncfusion.Maui.Spreadsheet;assembly=Syncfusion.Maui.Spreadsheet"
+             x:Class="ExpenseTracker.MainPage"
+             Title="Expense Tracker">
+
+    <Grid RowDefinitions="Auto,*"
+          Padding="10"
+          RowSpacing="10">
+
+        <Label Text="Monthly Expense Tracker"
+               FontSize="22"
+               FontAttributes="Bold" />
+
+        <spreadsheet:SfSpreadsheet
+            x:Name="Spreadsheet"
+            Grid.Row="1"
+            HorizontalOptions="Fill"
+            VerticalOptions="Fill" />
+
+    </Grid>
+
+</ContentPage>
